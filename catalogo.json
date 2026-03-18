@@ -1,0 +1,74 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Notebook Gamer",
+      "categoria": "Informática",
+      "preco": 4500.0,
+      "estoque": 8
+    },
+    {
+      "id": 2,
+      "nome": "Mouse Sem Fio",
+      "categoria": "Periféricos",
+      "preco": 120.5,
+      "estoque": 25
+    },
+    {
+      "id": 3,
+      "nome": "Teclado Mecânico",
+      "categoria": "Periféricos",
+      "preco": 299.9,
+      "estoque": 12
+    },
+    {
+      "id": 4,
+      "nome": "Monitor 24 Polegadas",
+      "categoria": "Monitores",
+      "preco": 899.99,
+      "estoque": 10
+    },
+    {
+      "id": 5,
+      "nome": "Headset USB",
+      "categoria": "Áudio",
+      "preco": 199.9,
+      "estoque": 15
+    },
+    {
+      "id": 6,
+      "nome": "SSD 1TB",
+      "categoria": "Armazenamento",
+      "preco": 429.9,
+      "estoque": 18
+    },
+    {
+      "id": 7,
+      "nome": "Webcam Full HD",
+      "categoria": "Vídeo",
+      "preco": 249.9,
+      "estoque": 9
+    },
+    {
+      "id": 8,
+      "nome": "Impressora Multifuncional",
+      "categoria": "Escritório",
+      "preco": 699.0,
+      "estoque": 6
+    },
+    {
+      "id": 9,
+      "nome": "Caixa de Som Bluetooth",
+      "categoria": "Áudio",
+      "preco": 159.9,
+      "estoque": 14
+    },
+    {
+      "id": 10,
+      "nome": "Mesa Digitalizadora",
+      "categoria": "Design",
+      "preco": 349.9,
+      "estoque": 5
+    }
+  ]
+}

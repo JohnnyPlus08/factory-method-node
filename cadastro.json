@@ -1,0 +1,60 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Johnny Plus",
+      "idade": 20,
+      "curso": "Desenvolvimento de Software Multiplataforma",
+      "cidade": "Diadema"
+    },
+    {
+      "id": 2,
+      "nome": "Maria Oliveira",
+      "idade": 22,
+      "curso": "Análise e Desenvolvimento de Sistemas",
+      "cidade": "São Bernardo do Campo"
+    },
+    {
+      "id": 3,
+      "nome": "Carlos Henrique",
+      "idade": 21,
+      "curso": "Banco de Dados",
+      "cidade": "Santo André"
+    },
+    {
+      "id": 4,
+      "nome": "Fernanda Lima",
+      "idade": 23,
+      "curso": "Gestão Empresarial",
+      "cidade": "Mauá"
+    },
+    {
+      "id": 5,
+      "nome": "Beatriz Souza",
+      "idade": 19,
+      "curso": "Desenvolvimento de Software Multiplataforma",
+      "cidade": "São Paulo"
+    },
+    {
+      "id": 6,
+      "nome": "Lucas Martins",
+      "idade": 24,
+      "curso": "Segurança da Informação",
+      "cidade": "Diadema"
+    },
+    {
+      "id": 7,
+      "nome": "Ana Clara",
+      "idade": 20,
+      "curso": "Desenvolvimento de Software Multiplataforma",
+      "cidade": "São Caetano do Sul"
+    },
+    {
+      "id": 8,
+      "nome": "Rafael Souza",
+      "idade": 25,
+      "curso": "Análise e Desenvolvimento de Sistemas",
+      "cidade": "São Paulo"
+    }
+  ]
+}

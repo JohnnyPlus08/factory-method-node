@@ -1,0 +1,26 @@
+{
+  "instituicao": "FATEC",
+  "campus": "Diadema",
+  "curso": "Desenvolvimento de Software Multiplataforma",
+  "disciplina": "Técnicas de Programação II",
+  "projeto": "Projeto 01 - Padrão GOF Factory Method",
+  "professor": "Professor da disciplina",
+  "semestre": "1º semestre de 2026",
+  "prazoEntrega": "20/03 às 09h40",
+  "tecnologias": [
+    "Node.js",
+    "JavaScript",
+    "HTTP",
+    "JSON",
+    "Programação orientada a objetos",
+    "Factory Method"
+  ],
+  "objetivos": [
+    "Criar um servidor HTTP sem framework",
+    "Aplicar o padrão de projeto Factory Method",
+    "Organizar o sistema em arquivos separados",
+    "Ler e exibir dados a partir de arquivos JSON",
+    "Criar navegação entre páginas com HTML estilizado",
+    "Demonstrar domínio da estrutura backend com Node.js"
+  ]
+}
